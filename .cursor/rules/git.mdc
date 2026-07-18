@@ -1,0 +1,8 @@
+---
+description: Git and commit conventions
+alwaysApply: true
+---
+- Always use conventional commits: feat:, fix:, chore:, refactor:, docs:, test:
+- Keep commits small and focused — one logical change per commit
+- Never commit build/, .dart_tool/, or .env files
+- Commit messages in present tense: "add login screen" not "added"

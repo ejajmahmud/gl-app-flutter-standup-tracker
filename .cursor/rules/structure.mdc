@@ -1,0 +1,8 @@
+---
+description: Project structure conventions
+alwaysApply: true
+---
+- Features go in lib/features/<feature_name>/
+- Shared widgets go in lib/core/widgets/
+- Never put business logic inside widget files
+- Models in models/, providers in providers/, screens in screens/

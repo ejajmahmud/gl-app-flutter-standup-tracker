@@ -1,0 +1,11 @@
+---
+description: Flutter and Dart coding conventions
+globs: lib/**/*.dart
+alwaysApply: false
+---
+- Use Riverpod for all state management, never setState except trivial local UI
+- Use Material 3 widgets and theming only
+- Prefer const constructors everywhere possible
+- Never use dynamic or var — always explicit types
+- Every public class needs a brief dartdoc comment
+- No force-unwrap (!) without an explanatory comment
